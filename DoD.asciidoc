@@ -9,4 +9,3 @@ Eine User Story ist “done”, wenn
 
 – die Dokumentation im Benutzerhandbuch im Wiki aktualisiert wurde,
 
-– und die Funktion auf der Testumgebung läuft.
