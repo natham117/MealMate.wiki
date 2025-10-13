@@ -5,8 +5,8 @@ Eine User Story ist “done”, wenn
 
 – alle Akzeptanzkriterien erfüllt sind,
 
-– der Code reviewed, getestet und fehlerfrei ist,
+– der Code von zwei Developern reviewed wurde,manuell getestet wurde und fehlerfrei ist,
 
-– die Dokumentation aktualisiert wurde,
+– die Dokumentation im Benutzerhandbuch im Wiki aktualisiert wurde,
 
 – und die Funktion auf der Testumgebung läuft.
