@@ -1,6 +1,11 @@
 Benutzerhandbuch.jpg
 
 # Navigationsbar
+**Beschreibung:**
+Für die Clientseitige Navigation wurde der Angular Router implementiert.
+In der app.config.ts wird der Router über provideRouter(routes) bereitgestellt, wobei die Routen in app.routes.ts definiert sind.
+Die Anwendung verwendet routerLink-Direktiven zur Navigation zwischen den Komponenten und ein <router-outlet> zur dynamischen Anzeige der aktiven Seite.
+
 **Funktionsweise:**
 Beim Klick auf ein Navigationselement wird die URL geändert, ohne die Seite neu zu laden.
 Der Router rendert die entsprechende Komponente im <router-outlet>.
