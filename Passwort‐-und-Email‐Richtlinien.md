@@ -1,7 +1,5 @@
 # Passwordrichtlinien:
-Mindestanforderungen an Passwortstärke
-
-Mindestens 8 Zeichen
+Mindestanforderungen an Passwortstärke: Mindestens 8 Zeichen
 
 Das Passwort muss mindestens 8 Zeichen, eine Zahl und einen Großbuchstaben enthalten.
 
