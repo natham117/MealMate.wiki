@@ -2,12 +2,7 @@ Mindestanforderungen an Passwortstärke
 
 Mindestens 8 Zeichen
 
-Muss mindestens drei der folgenden vier Kategorien enthalten:
-
-1. Großbuchstaben (A–Z)
-2. Kleinbuchstaben (a–z)
-3. Ziffern (0–9)
-4. Sonderzeichen (!, @, #, $, %, ^, &, *, usw.)
+Das Passwort muss mindestens 8 Zeichen, eine Zahl und einen Großbuchstaben enthalten.
 
 Keine Leerzeichen oder Unicode-Steuerzeichen
 
