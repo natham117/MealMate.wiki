@@ -41,4 +41,5 @@ Letztes Label (TLD) mindestens 2 Zeichen (z. B. de, com, museum).
 
 Nur Buchstaben (für einfache Validierung). Wenn du IDN/Unicode unterstützen willst, siehe Hinweis unten.
 
-## Verwerfen: leere Teile, @ mehrfach, Leerzeichen, Steuerzeichen.
+## Verwerfen: 
+leere Teile, @ mehrfach, Leerzeichen, Steuerzeichen.
