@@ -14,18 +14,18 @@ Optional: Salting pro Benutzer
 
 Format: local-part@domain
 
-local-part
+## local-part
 
-## Erlaubte Zeichen: 
+### Erlaubte Zeichen: 
 Buchstaben (a–z A–Z), Ziffern (0–9) und diese Sonderzeichen: .!#$%&'*+/=?^_{|}~-`
 
 Darf nicht mit . beginnen oder enden.
 
 Keine aufeinanderfolgenden Punkte (..) erlaubt.
 
-## Maximale Länge:  64 Zeichen.
+### Maximale Länge:  64 Zeichen.
 
-domain
+## domain
 
 Besteht aus Labels getrennt durch . (z. B. example.com → example und com).
 
