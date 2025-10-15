@@ -1,7 +1,7 @@
 
 Folgende Personas werden in den user Stories genutzt:
 
-*Nutzer oder Nutzende Person* : Nutzende Personen sind alle Personen die die App Nutzen wollen
+*Nutzer oder Nutzende Person* : Nutzende Personen sind alle Personen die die App Nutzen wollen.
                                 In den meisten Fällen handelt es sich um Personen die neue Rezepte ausprobieren wollen, nicht wissen was sie kochen                      sollen oder ihre Rezepte mit anderen teilen wollen
 
 *Hildegart*: Altersspanne 60-99
