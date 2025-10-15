@@ -14,5 +14,5 @@ Folgende Personas werden in den user Stories genutzt:
 *Justus Aurelius*: Alterspanne 16-30
                  ist mit Technik aufgewachsen und kann damit umgehen 
 
-*Jean Jaques* : Altersspanne 16-99
+*Jéan Jaques* : Altersspanne 16-99
                 Spricht eine andere Sprache
