@@ -1,6 +1,6 @@
 [Mockups.pdf](https://github.com/user-attachments/files/23016077/Home.pdf)
 ### Logo
-<img width="1920" height="850" alt="7" src="https://github.com/user-attachments/assets/fc1f6911-cdbb-4e86-8bed-8923d58174b3" />
+<img width="1920" height="800" alt="7" src="https://github.com/user-attachments/assets/fc1f6911-cdbb-4e86-8bed-8923d58174b3" />
 
 ### Startseite
 <img width="1920" height="800" alt="1" src="https://github.com/user-attachments/assets/22111f44-ac0a-45cd-bf09-8b115998f3ca" />
